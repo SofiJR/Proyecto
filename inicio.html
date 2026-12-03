@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Bienvenido</h1>
+        <h2 id="bienvenida"></h2>
+        <p>Has iniciado sesión correctamente.</p>
+        <button id="cerrarSesion">Cerrar sesión</button>
+    </div>
+
+    <div class="contenedor">
+        <h2>Registro de información</h2>
+
+        <form id="formDatos">
+            <input type="text" name="Nombre" placeholder="Nombre" required>
+            <input type="text" name="Apellido" placeholder="Apellido" required>
+            <input type="text" name="Tipo de documento" placeholder="Tipo de documento" required>
+            <input type="text" name="Documento" placeholder="Número de documento" required>
+            <input type="date" name="Fecha de nacimiento" required>
+            <input type="tel" name="Telefono" placeholder="Teléfono" required>
+            <input type="email" name="Correo" placeholder="Correo electrónico" required>
+            <input type="text" name="Ciudad" placeholder="Ciudad" required>
+            <input type="text" name="Direccion" placeholder="Dirección" required>
+            <input type="text" name="Barrio" placeholder="Barrio" required>
+            <input type="text" name="Ocupacion" placeholder="Ocupación" required>
+            <input type="text" name="Institucion" placeholder="Institución" required>
+            <input type="text" name="Programa" placeholder="Programa o curso" required>
+            <input type="text" name="Jornada" placeholder="Jornada" required>
+            <input type="text" name="Contacto de emergencia" placeholder="Contacto de emergencia" required>
+
+            <button type="submit">Guardar información</button>
+        </form>
+
+        <p id="mensaje"></p>
+        <h2>Registros guardados</h2>
+        <div id="registros"></div>
+    </div>
+
+    <script src="js/inicio.js"></script>
+</body>
+</html>

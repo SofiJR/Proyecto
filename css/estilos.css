@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f2f2f2; margin: 0; padding: 20px; }
+.contenedor { max-width: 700px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; }
+input { display: block; width: 95%; padding: 10px; margin: 10px 0; }
+button { padding: 10px 18px; margin: 10px 0; cursor: pointer; }
+small { color: red; }
